@@ -1,0 +1,237 @@
+[
+  {
+    "slug": "express-legal-services-inc-indianapolis",
+    "name": "Express Legal Services, Inc.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "102 Granby Dr Suite 103, Indianapolis, IN 46229",
+    "lat": 39.7683331,
+    "lng": -86.1583502,
+    "phone": "317-622-2373",
+    "website": "https://expressls.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process service with automation and 26 years of experience in Indianapolis.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:51",
+    "sentiment": null
+  },
+  {
+    "slug": "hoosier-process-service-llc-indianapolis",
+    "name": "Hoosier Process Service, LLC",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7683331,
+    "lng": -86.1583502,
+    "phone": "3872053872",
+    "website": "https://hoosierprocessservice.com",
+    "email": "manager@HoosierProcessService.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides routine or rush process serving and document services throughout the USA since 2017, including subpoena domestication.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "rush service",
+      "subpoena domestication"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:51",
+    "sentiment": null
+  },
+  {
+    "slug": "lexitas-indianapolis",
+    "name": "Lexitas",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7683331,
+    "lng": -86.1583502,
+    "phone": "1317362031",
+    "website": "https://www.lexitaslegal.com/locations/indianapolis",
+    "email": "jobs@weserveus.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "One of the largest process servers in Indianapolis, delivering fast, reliable, and responsible service of process.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:51",
+    "sentiment": null
+  },
+  {
+    "slug": "lexitas-evolution-process-service-indianapolis",
+    "name": "Lexitas - Evolution Process Service",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7683331,
+    "lng": -86.1583502,
+    "phone": "(877) 659-3448",
+    "website": "http://www.processserver.pro",
+    "email": "office@processserver.pro",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Large process serving operation providing fast and reliable service throughout Indiana.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "court filing",
+      "skip tracing",
+      "subpoena service",
+      "private investigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:51",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "quick responses",
+        "accommodating",
+        "reliable",
+        "responsive"
+      ],
+      "highlights": [
+        {
+          "text": "you guys really are the most professional and accommodating",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I doubt I will ever use anyone else",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I really appreciate all your service and quick responses",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Highly positive review from an attorney praising professional service, quick responses, and accommodating support with strong loyalty and referral intent."
+    }
+  },
+  {
+    "slug": "local-process-inc-indianapolis",
+    "name": "Local Process, Inc.",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7683331,
+    "lng": -86.1583502,
+    "phone": "(888) 511-1919",
+    "website": "http://www.indianapolis-processserver.com",
+    "email": "service@localprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Statewide process serving with rush service available throughout Indiana.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "stakeout/rush service"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:51",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "fast service",
+        "professional",
+        "responsive",
+        "reliable",
+        "great customer service"
+      ],
+      "highlights": [
+        {
+          "text": "Very fast service & very professional. Will definitely use again.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Did not have to ask or beg for status. Great customer service and prompt replies!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Less than 24 hours - results. Price was very reasonable.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They were quick and provided updates throughout the process.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Consistently excellent reputation for fast, professional service with outstanding customer communication and fair pricing."
+    }
+  },
+  {
+    "slug": "us-legal-support-indianapolis",
+    "name": "U.S. Legal Support",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7683331,
+    "lng": -86.1583502,
+    "phone": "",
+    "website": "https://www.uslegalsupport.com/process-serving/indianapolis/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Reliable process serving in Indianapolis and all 50 states, enhancing litigation workflow.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:51",
+    "sentiment": null
+  }
+]

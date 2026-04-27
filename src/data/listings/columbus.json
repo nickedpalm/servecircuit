@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "all-ohio-247-process-servers-columbus",
+    "name": "All Ohio 24/7 Process Servers",
+    "city": "Columbus",
+    "state": "OH",
+    "address": "3446 E Deshler Ave #B, Columbus, OH 43227",
+    "lat": 39.9622601,
+    "lng": -83.0007065,
+    "phone": "(614) 258-8904",
+    "website": "https://processserviceohio.com",
+    "email": "Godbrothercom@sbcglobal.net",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 0,
+    "description": "Professional process servers serving all 88 Ohio counties, nationwide and international, with court filings, investigations, skip tracing, and legal research.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "court filings",
+      "skip tracing",
+      "investigations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:54",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "process serving",
+        "court filings",
+        "skip tracing",
+        "investigations"
+      ],
+      "highlights": [
+        {
+          "text": "Five-Star Rated",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We know the law, and we keep it on your side",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Professional process servers serving all 88 Ohio counties, nationwide and international, with court filings, investigations, skip tracing, and legal research."
+    }
+  },
+  {
+    "slug": "encore-process-service-columbus",
+    "name": "Encore Process Service",
+    "city": "Columbus",
+    "state": "OH",
+    "address": "2862 Johnstown Rd., Ste. 200, Columbus, Ohio 43219",
+    "lat": 39.9622601,
+    "lng": -83.0007065,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process serving in Columbus.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:54",
+    "sentiment": null
+  },
+  {
+    "slug": "freeman-process-service-llc-columbus",
+    "name": "Freeman Process Service, LLC",
+    "city": "Columbus",
+    "state": "OH",
+    "address": "",
+    "lat": 39.9622601,
+    "lng": -83.0007065,
+    "phone": "(614) 329-3854",
+    "website": "https://www.freemanprocessservice.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Timely and professional process service covering Columbus and central Ohio area.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "central Ohio coverage"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:54",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "process serving",
+        "central Ohio coverage"
+      ],
+      "highlights": [
+        {
+          "text": "TIMELY AND PROFESSIONAL SERVICE YOU CAN RELY ON",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Timely and professional process service covering Columbus and central Ohio area."
+    }
+  },
+  {
+    "slug": "we-serve-law-llc-columbus",
+    "name": "We Serve Law LLC",
+    "city": "Columbus",
+    "state": "OH",
+    "address": "",
+    "lat": 39.9622601,
+    "lng": -83.0007065,
+    "phone": "",
+    "website": "https://www.weservelaw.com/states/nebraska-process-server",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "National process serving company offering complete state coverage in Nebraska with skilled local servers.",
+    "certifications": [],
+    "services": [
+      "Process serving",
+      "Statewide coverage"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:55:07",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "service of process",
+        "online submission",
+        "statewide coverage"
+      ],
+      "highlights": [
+        {
+          "text": "Dependable process serving",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Trusted and dependable choice",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Dependable process serving across entire Ohio with quick service, easy online ordering, and comprehensive state coverage."
+    }
+  }
+]

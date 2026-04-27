@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "lone-star-attorney-services-inc-houston",
+    "name": "Lone Star Attorney Services, Inc.",
+    "city": "Houston",
+    "state": "TX",
+    "address": "Not provided",
+    "lat": 29.7589382,
+    "lng": -95.3676974,
+    "phone": "Not provided",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service process serving agency with years of experience serving documents for law firms, businesses, and individuals. Covers all of Texas.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "statewide coverage"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:16",
+    "sentiment": null
+  },
+  {
+    "slug": "one-source-process-houston",
+    "name": "One Source Process",
+    "city": "Houston",
+    "state": "TX",
+    "address": "Not provided",
+    "lat": 29.7589382,
+    "lng": -95.3676974,
+    "phone": "1-800-668-5448",
+    "website": "https://www.onesourceprocess.com",
+    "email": "info@onesourceprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional process serving and expedited apostille services across entire state of Texas. Serves individuals, attorneys, law firms, and government agencies. Available 7 days a week with same-day service options.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "apostille services",
+      "same-day service",
+      "volume discounts"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:16",
+    "sentiment": null
+  },
+  {
+    "slug": "proof-serve-houston",
+    "name": "Proof Serve",
+    "city": "Houston",
+    "state": "TX",
+    "address": "Not provided",
+    "lat": 29.7589382,
+    "lng": -95.3676974,
+    "phone": "Not provided",
+    "website": "https://www.proofserve.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nationwide network of vetted process servers with coverage throughout all 50 states including Texas. Provides live updates and mapped verification of service attempts.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "live updates",
+      "mapped verification",
+      "nationwide network"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:16",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.72,
+      "keywords": [
+        "process serving",
+        "reliability",
+        "innovation",
+        "error prevention",
+        "superior service"
+      ],
+      "highlights": [
+        {
+          "text": "After losing a client due to a process serve error, I knew there had to be a better way",
+          "sentiment": "negative"
+        },
+        {
+          "text": "That's why we created Proof",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Founder leverages past service failure as origin story for creating Proof, demonstrating problem-solving focus and commitment to reliability in process serving."
+    }
+  },
+  {
+    "slug": "we-serve-law-llc-houston",
+    "name": "We Serve Law LLC",
+    "city": "Houston",
+    "state": "TX",
+    "address": "Not provided",
+    "lat": 29.7589382,
+    "lng": -95.3676974,
+    "phone": "Not provided",
+    "website": "https://www.weservelaw.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Statewide Texas process servers providing legal document service with same-day service options. US Department of Justice approved. Covers all counties in Texas.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "same-day service",
+      "statewide coverage",
+      "online request submission"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:16",
+    "sentiment": null
+  }
+]

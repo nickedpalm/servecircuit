@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "north-texas-process-services-dallas",
+    "name": "North Texas Process Services",
+    "city": "Dallas",
+    "state": "TX",
+    "address": "Not provided",
+    "lat": 32.7762719,
+    "lng": -96.7968559,
+    "phone": "Not provided",
+    "website": "https://www.northtxprocessservice.com",
+    "email": "servenorthtx@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Legal process servers serving Dallas-Fort Worth area. Provides process servers, skip tracers, court filing experts, and notary services.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "skip tracing",
+      "court filing",
+      "notary services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:16",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "reliable",
+        "communication",
+        "helpful",
+        "trustworthy",
+        "above-and-beyond"
+      ],
+      "highlights": [
+        {
+          "text": "Great communication, A+ results, would recommend",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Roy and Colton are awesome. They stepped up when another company dropped the ball!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Excellent service and they do what they say they will",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Their professionalism and thorough communication gave me peace of mind",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Consistently praised for professional service, reliable execution, and exceptional communication across all reviews."
+    }
+  }
+]

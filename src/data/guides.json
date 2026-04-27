@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "process-server-rate-guide-2026",
+    "title": "Process Server Rate Guide 2026",
+    "subtitle": "NAPPS-certified rates for every state in 2026",
+    "description": "Set realistic budgets for process serving with current state-level pricing data. Compare NAPPS-certified rates across service types and rush options to find the best value for your firm.",
+    "bullets": [
+      "NAPPS-certified rates: 50-state pricing breakdown and regional differences",
+      "Service costs: standard delivery, rush processing, and certification fees",
+      "Hourly vs. per-service models: which saves your firm money",
+      "2026 market benchmarks: what top firms are actually paying"
+    ],
+    "pdfUrl": "/guides/pdf/process-server-rate-guide-2026.pdf",
+    "category": "Pricing"
+  },
+  {
+    "slug": "process-server-vetting-guide",
+    "title": "Process Server Vetting Guide",
+    "subtitle": "What to Check Before Hiring Your Next Server",
+    "description": "Avoid failed serves and missed deadlines. Discover what NAPPS certification means, how to evaluate geographic coverage, and which success metrics matter most when vetting process servers for your firm.",
+    "bullets": [
+      "Why NAPPS-Certified Servers Have Better Success Rates",
+      "Coverage Gap Analysis Template for Multi-State Firms",
+      "Reliability Metrics That Predict On-Time Delivery",
+      "Pricing Benchmarks: Typical Costs Per Serve Type"
+    ],
+    "pdfUrl": "/guides/pdf/process-server-vetting-guide.pdf",
+    "category": "Vetting"
+  },
+  {
+    "slug": "service-of-process-compliance-checklist",
+    "title": "Service Of Process Compliance Checklist",
+    "subtitle": "Catch Service-of-Process Mistakes Before They Dismiss Your Case",
+    "description": "Improper service of process leads to case dismissals and wasted attorney time. This checklist walks through jurisdictional rules, documentation requirements, and NAPPS standards to protect every case.",
+    "bullets": [
+      "Avoid improper service \u2014 the top case dismissal trigger",
+      "Verify NAPPS compliance and state-specific service requirements",
+      "Ensure bulletproof proof-of-service documentation for court filing",
+      "Catch jurisdictional mistakes before filing \u2014 not after"
+    ],
+    "pdfUrl": "/guides/pdf/service-of-process-compliance-checklist.pdf",
+    "category": "How-To"
+  }
+]

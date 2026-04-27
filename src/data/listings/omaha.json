@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "action-process-service-omaha",
+    "name": "Action Process Service",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "6311 Ames Ave. #1091, Omaha, Nebraska 68104",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "(888) 511-1919",
+    "website": "http://www.omaha-processserver.com",
+    "email": "service@localprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers process serving statewide with rush service available.",
+    "certifications": [],
+    "services": [
+      "PS ST",
+      "Rush service"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:55:07",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "fast service",
+        "professional",
+        "responsive communication",
+        "reliable",
+        "good value"
+      ],
+      "highlights": [
+        {
+          "text": "Great customer service and prompt replies!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very fast service & very professional",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Quick and provided updates throughout the process",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Less than 24 hours - results. Price was very reasonable",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Action Process Service receives overwhelmingly positive reviews praising their fast turnaround, professional communication, responsiveness, and reasonable pricing."
+    }
+  },
+  {
+    "slug": "constable-court-services-omaha",
+    "name": "Constable Court Services",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "1777215968",
+    "website": "https://constablecourtservices.com/nebraska-process-servers-3/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "National process serving company with 92% success rate for service of process in Nebraska.",
+    "certifications": [],
+    "services": [
+      "Process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:55:07",
+    "sentiment": null
+  },
+  {
+    "slug": "front-range-legal-process-service-omaha",
+    "name": "Front Range Legal Process Service",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "(402) 218-4797",
+    "website": "https://frlps.com/locations/omaha/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers same-day, rush, and routine process service throughout Nebraska including court filing, surveillance, document retrieval, and courier services.",
+    "certifications": [],
+    "services": [
+      "Process service",
+      "Court filing",
+      "Surveillance",
+      "Document retrieval",
+      "Legal courier"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:55:07",
+    "sentiment": null
+  },
+  {
+    "slug": "thomas-and-thomas-court-reporting-omaha",
+    "name": "Thomas and Thomas Court Reporting",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "",
+    "website": "https://ttcrs.com/services/process-service",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides process service for subpoenas, complaints, summons, and dissolutions with surveillance for difficult serves.",
+    "certifications": [],
+    "services": [
+      "Process service",
+      "Subpoenas",
+      "Surveillance",
+      "Investigations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:55:07",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,167 @@
+{
+  "name": "Process Servers",
+  "brandName": "ServeCircuit",
+  "slug": "servecircuit",
+  "domain": "servecircuit.com",
+  "siteUrl": "https://servecircuit.com",
+  "tagline": "Licensed process servers, independently verified.",
+  "description": "The most comprehensive directory of NAPPS-certified and state-licensed process servers, skip tracers, and legal document specialists in the United States.",
+  "jobValue": "$75-500 per serve",
+  "industry": "legal",
+  "primaryKeyword": "process server",
+  "secondaryKeywords": [
+    "legal process serving",
+    "skip tracing service",
+    "court document delivery",
+    "subpoena service",
+    "rush process server",
+    "same-day process service"
+  ],
+  "certifications": [
+    "NAPPS Certified Process Server (National Association of Professional Process Servers)",
+    "CCPS (Florida Certified Civil Process Server \u2014 Florida Supreme Court)",
+    "California Registered Process Server (RPS \u2014 County Clerk Registration)",
+    "Texas Licensed Court Process Server (OCA \u2014 Office of Court Administration)",
+    "PPSA Member in Good Standing (Professional Process Servers Association)",
+    "PI Licensed Process Server (State Private Investigator License \u2014 skip tracing)"
+  ],
+  "extraFields": [],
+  "cityPagePromptContext": "Process servers deliver legal documents \u2014 summons, complaints, subpoenas, court orders, eviction notices \u2014 to defendants and witnesses on behalf of attorneys, law firms, courts, and collections agencies. Licensed or registered professionals ensure proper service of process under each state's rules of civil procedure. Attorneys, paralegals, and collections firms hire them for time-sensitive deadline compliance, skip tracing hard-to-locate individuals, same-day or rush service in active litigation, and affidavits of service suitable for filing with the court.\n",
+  "contactEmail": "contact@servecircuit.com",
+  "buyerPersona": "attorneys and collections firms",
+  "servicePhrase": "process serving",
+  "primaryCredential": "NAPPS Certified",
+  "buyerSearchContext": "when they need to serve summons, complaints, subpoenas, court orders, or other legal documents on individuals or businesses under strict court deadlines",
+  "editorialAuthor": {
+    "name": "Nick Palmer",
+    "title": "Founder & Lead Researcher",
+    "bio": "Nick built this directory to help attorneys and collections firms find licensed process servers without relying on courthouse bulletin boards or word-of-mouth \u2014 a gap he discovered when a missed service deadline nearly derailed a case he was tracking for a legal tech project.",
+    "linkedin": "https://linkedin.com/in/nickedpalmer"
+  },
+  "stripeSponsoredLink": "",
+  "stripeCityProLink": "",
+  "stripeFeaturedMonthlyLink": "https://buy.stripe.com/fZudR89vkeO495q6Eha3v02",
+  "stripeFeaturedAnnualLink": "https://buy.stripe.com/3cI14mbDs5duepK2o1a3v03",
+  "stripeCityProMonthlyLink": "https://buy.stripe.com/7sY5kC7ncdK0dlG4w9a3v04",
+  "stripeCityProAnnualLink": "https://buy.stripe.com/3cI4gy4b035m81m7Ila3v05",
+  "stripeFeaturedProductId": "prod_UFN11uMW4BAvKJ",
+  "stripeCityProProductId": "prod_UFN1hAgTZ86Yyo",
+  "stripeFeaturedMonthlyPriceId": "price_1TQgdvCIgRyRDQ2PWmkXLPFn",
+  "stripeFeaturedAnnualPriceId": "price_1TQgdxCIgRyRDQ2PYLM7Qw5c",
+  "stripeCityProMonthlyPriceId": "price_1TQgdyCIgRyRDQ2Pvu7gC7P0",
+  "stripeCityProAnnualPriceId": "price_1TQge0CIgRyRDQ2Pj3i2CYIc",
+  "pricing": {
+    "featuredMonthlyUsd": 49,
+    "featuredAnnualUsd": 441,
+    "cityProMonthlyUsd": 149,
+    "cityProAnnualUsd": 1341
+  },
+  "listmonkListId": "9",
+  "listmonkTplMagicLink": "74",
+  "listmonkTplLeadNotify": "75",
+  "listmonkTplGuideDelivery": "76",
+  "ga4MeasurementId": "G-RX1057BYS3",
+  "turnstileSitekey": "",
+  "turnsiteSitekey": "",
+  "googleAnalyticsId": "G-RX1057BYS3",
+  "foundedYear": 2026,
+  "listings": {
+    "schema": [
+      {
+        "key": "state_licensed",
+        "type": "boolean",
+        "label": "State Licensed / Registered Process Server",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for state registration numbers, license IDs, or explicit phrases like 'Registered Process Server', 'Licensed by the State of...', or county clerk registration numbers on homepage, about page, or footer."
+      },
+      {
+        "key": "years_experience",
+        "type": "number",
+        "label": "Years of Experience",
+        "display": "range",
+        "facet": false,
+        "unit": "years",
+        "scrape_hint": "Extract from 'About Us', team bios, or '15+ years serving attorneys in [area]' statements; calculate from founding year if business start date is provided."
+      },
+      {
+        "key": "certifications",
+        "type": "multi_enum",
+        "label": "Professional Certifications",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "NAPPS Certified",
+          "CCPS (Florida)",
+          "California RPS",
+          "Texas OCA Licensed",
+          "PPSA Member",
+          "PI Licensed"
+        ],
+        "scrape_hint": "Scan certifications section, team credentials, logos, or footer for NAPPS, state-specific registration identifiers, PPSA membership badges, or PI license numbers; match exact acronyms and full names."
+      },
+      {
+        "key": "rush_service_available",
+        "type": "boolean",
+        "label": "Rush / Same-Day Service",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Check for mentions of 'same-day service', 'rush service', 'emergency process serving', or explicit turnaround guarantees of under 24 hours on services or FAQ pages."
+      },
+      {
+        "key": "skip_tracing_capable",
+        "type": "boolean",
+        "label": "Skip Tracing",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'skip tracing', 'locate subjects', 'address verification', 'hard-to-serve individuals', or database search capabilities mentioned in service descriptions."
+      },
+      {
+        "key": "attempt_turnaround",
+        "type": "enum",
+        "label": "First Attempt Turnaround",
+        "display": "text",
+        "facet": true,
+        "enum": [
+          "Same Day",
+          "24-48 Hours",
+          "3-5 Business Days",
+          "1 Week+"
+        ],
+        "scrape_hint": "Extract from service descriptions, FAQs, or 'How It Works' sections; look for phrases like 'first attempt within 24 hours' or 'we attempt service within 2 business days of receipt'."
+      },
+      {
+        "key": "service_types",
+        "type": "multi_enum",
+        "label": "Service Types Offered",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "Summons & Complaints",
+          "Subpoenas",
+          "Eviction Notices",
+          "Court Orders",
+          "Collections / Debt Notices",
+          "International Service"
+        ],
+        "scrape_hint": "Parse services menu, homepage offerings, or practice-area pages; match keywords like 'subpoena service', 'unlawful detainer', 'Hague Convention', 'wage garnishment', or 'small claims'."
+      },
+      {
+        "key": "phone",
+        "type": "phone",
+        "label": "Phone Number",
+        "display": "text",
+        "facet": false,
+        "scrape_hint": "Extract from header, footer, contact page, or click-to-call buttons; normalize to standard format (e.g., (555) 123-4567)."
+      },
+      {
+        "key": "website",
+        "type": "url",
+        "label": "Website",
+        "display": "link",
+        "facet": false,
+        "scrape_hint": "Capture primary domain from browser address bar, homepage links, or business listings; ensure full URL with https:// protocol."
+      }
+    ]
+  }
+}

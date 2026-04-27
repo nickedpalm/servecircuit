@@ -1,0 +1,145 @@
+generated_at: '2026-04-27T03:38:44+00:00'
+refs:
+  cf.d1_db:
+    extra:
+      binding_name: LEADS_DB
+    id: 56786ddf-957d-4d15-b34b-6fd3c280d4fb
+    kind: cf.d1_db
+    name: directory_servecircuit
+  cf.dns_records:
+    extra:
+      content: servecircuit.pages.dev
+      zone_id: a0ec91e3698299dd4e584dce665b7bd0
+    id: fae5d827f9b41fbb673cd7359164d393
+    kind: cf.dns_records
+    name: servecircuit.com
+  cf.email_routing:
+    extra:
+      enabled: true
+    id: a0ec91e3698299dd4e584dce665b7bd0
+    kind: cf.email_routing
+    name: servecircuit.com
+  cf.pages_project:
+    extra:
+      subdomain: servecircuit.pages.dev
+    id: servecircuit
+    kind: cf.pages_project
+    name: servecircuit
+  cf.r2_bucket:
+    extra:
+      binding_name: PHOTOS
+    id: servecircuit-photos
+    kind: cf.r2_bucket
+    name: servecircuit-photos
+  cf.turnstile:
+    extra:
+      secret: ''
+      soft_skipped: widget_cap
+    id: ''
+    kind: cf.turnstile
+    name: servecircuit
+  content.enrich:
+    extra:
+      exported: 143
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/src/data/listings
+    kind: content.enrich
+    name: servecircuit
+  content.faqs:
+    extra:
+      count: 12
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/src/data/faqs.json
+    kind: content.faqs
+    name: servecircuit
+  content.generate:
+    extra:
+      blog_posts: 28
+      cities: 68
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/src/content
+    kind: content.generate
+    name: servecircuit
+  content.images:
+    extra:
+      articles: '28'
+      cities: '68'
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/images.json
+    kind: content.images
+    name: servecircuit
+  content.interlink:
+    extra:
+      stamp_mtime: '1777233619.7207763'
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/.interlink-stamp
+    kind: content.interlink
+    name: servecircuit
+  content.lead_magnets:
+    extra:
+      count: 3
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/src/data/guides.json
+    kind: content.lead_magnets
+    name: servecircuit
+  content.scrape:
+    extra:
+      count: 143
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/pipeline.db
+    kind: content.scrape
+    name: servecircuit
+  d1.migrations:
+    extra:
+      applied: 8
+    id: directory_servecircuit
+    kind: d1.migrations
+    name: servecircuit
+  ga4.property:
+    extra:
+      measurement_id: G-RX1057BYS3
+    id: G-RX1057BYS3
+    kind: ga4.property
+    name: servecircuit
+  github.repo:
+    extra: {}
+    id: nickedpalm/servecircuit
+    kind: github.repo
+    name: nickedpalm/servecircuit
+  gsc.verify:
+    extra:
+      api_verified: true
+      content: google-site-verification=VJeEz0mBWwt1M7q6Zj4-aU1snCJALt0c99Fq112KVZ8
+    id: b469a97539aee4a69acf4692aba64e69
+    kind: gsc.verify
+    name: servecircuit.com
+  listmonk.api_user:
+    extra:
+      password: EWD-GMVg3cLW8KNVVcvvZagyRNz2LZLa
+    id: servecircuit-api
+    kind: listmonk.api_user
+    name: servecircuit-api
+  local.colors:
+    extra:
+      primary: '#325acd'
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/colors.json
+    kind: local.colors
+    name: servecircuit
+  local.logos:
+    extra:
+      copied: 11
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/public
+    kind: local.logos
+    name: servecircuit
+  local.scaffold:
+    extra:
+      domain: servecircuit.com
+    id: /home/nick/directory-factory/factory/verticals/servecircuit/vertical.json
+    kind: local.scaffold
+    name: servecircuit
+  local.template_sync:
+    extra:
+      count: '20'
+      synced: src/components,src/pages,src/layouts,src/utils,src/lib,src/scripts,src/types,src/assets/styles,src/assets/fonts,_functions,migrations,src/config.ts,src/env.d.ts,src/types.d.ts,src/navigation.ts,astro.config.ts,tailwind.config.js,tsconfig.json,public/_headers,public/_redirects
+    id: /home/nick/directory-factory/factory/verticals/servecircuit
+    kind: local.template_sync
+    name: servecircuit
+  ses.domain_verify:
+    extra:
+      dkim_count: 3
+    id: servecircuit.com
+    kind: ses.domain_verify
+    name: servecircuit.com

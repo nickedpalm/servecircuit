@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "texas-process-services-san-antonio",
+    "name": "Texas Process Services",
+    "city": "San Antonio",
+    "state": "TX",
+    "address": "2186 Jackson Keller Road, Suite #1190, San Antonio, TX 78213; 8806 N. Navarro, Suite 600-201, Victoria, TX 77904; 5208 N 10th St Suite #5101, McAllen, TX 78504",
+    "lat": 29.4246002,
+    "lng": -98.4951405,
+    "phone": "Not provided",
+    "website": "https://www.texasprocessservices.com",
+    "email": "TexasProcessServices@yahoo.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service legal company specializing in process serving, skip traces, court filing, document retrieval, courier service, and private investigation services.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "skip traces",
+      "court filing",
+      "document retrieval",
+      "courier service",
+      "private investigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:16",
+    "sentiment": null
+  }
+]

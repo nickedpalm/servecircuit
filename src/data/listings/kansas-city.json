@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "abc-legal-kansas-city",
+    "name": "ABC Legal",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "Not provided",
+    "website": "https://www.abclegal.com",
+    "email": "testingwebdeveloper@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Trusted by the US DOJ. Serves anywhere in Louisiana with 4 to 6 service attempts per request, proof of service with photo and GPS evidence. Starting at $135 per address and party served.",
+    "certifications": [],
+    "services": [
+      "process service",
+      "proof of service with photo and GPS evidence"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:54:27",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "reliable",
+        "efficient",
+        "professional",
+        "thorough",
+        "cost-effective",
+        "comprehensive"
+      ],
+      "highlights": [
+        {
+          "text": "hit the jackpot with ABC Legal Services. I strongly recommend all your legal needs to ABC",
+          "sentiment": "positive"
+        },
+        {
+          "text": "their service was a huge relief for me and so appreciated!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Cost to value ratio...would make it financially irresponsible to use anyone else",
+          "sentiment": "positive"
+        },
+        {
+          "text": "found and serve the defendant...even with old address you were able to find the correct one",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ABC Legal receives uniformly strong praise across all reviews for reliable, efficient service, exceptional value, and professional handling of complex process serving cases."
+    }
+  },
+  {
+    "slug": "argo-process-servers-llc-kansas-city",
+    "name": "Argo Process Servers, LLC",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "3850 E Farm Road 156, Springfield, Missouri 65809",
+    "lat": 37.1651455,
+    "lng": -93.2084177,
+    "phone": "(417) 655-5451",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process serving in Springfield and surrounding counties",
+    "certifications": [],
+    "services": [
+      "Process serving",
+      "Personal service"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:04",
+    "sentiment": null
+  },
+  {
+    "slug": "illinois-process-servers-llc-kansas-city",
+    "name": "Illinois Process Servers, LLC",
+    "city": "Kansas City",
+    "state": "IL",
+    "address": "Not provided",
+    "lat": 40.9477042,
+    "lng": -90.4101431,
+    "phone": "Not provided",
+    "website": "https://springfieldillinoisprocessservers.com",
+    "email": "illinoisprocessservers@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Licensed detective agency offering process serving, court paper filing, and document retrieval",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "filing court papers",
+      "document retrieval"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:36",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.85,
+      "keywords": [
+        "licensed",
+        "fast service",
+        "reliable",
+        "experienced",
+        "professional",
+        "same-day"
+      ],
+      "highlights": [
+        {
+          "text": "licensed detective agency offering fast and reliable service to Central Illinois",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Owner John Pennell has 15+ years in the industry, prides himself on excellent communication",
+          "sentiment": "positive"
+        },
+        {
+          "text": "serves in an ethical, honorable and composed manner",
+          "sentiment": "positive"
+        },
+        {
+          "text": "licensed through Illinois Department of Financial and Professional Regulation and maintains professional liability insurance",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Company presents strong credentials with 15+ years of experience, licensing, insurance, and emphasis on fast reliable service and client communication, though this reflects self-promotional website content rather than independent customer reviews."
+    }
+  },
+  {
+    "slug": "one-source-process-kansas-city",
+    "name": "One Source Process",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "800-668-5448",
+    "website": "https://www.onesourceprocess.com",
+    "email": "info@onesourceprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Experienced staff specializing in process service, skip tracing, court filings, and legal services across Louisiana. Dedicated to professional, confidential and quality services statewide and nationwide.",
+    "certifications": [],
+    "services": [
+      "process service",
+      "skip tracing",
+      "court filings",
+      "legal services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:54:27",
+    "sentiment": null
+  },
+  {
+    "slug": "patton-legal-services-kansas-city",
+    "name": "Patton Legal Services",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "",
+    "website": "https://www.pattonlegalservicesnwa.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Top-rated licensed and insured process server with nationwide network",
+    "certifications": [],
+    "services": [
+      "Process serving",
+      "Summons",
+      "Subpoenas",
+      "Complaints",
+      "Writs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:04",
+    "sentiment": null
+  }
+]

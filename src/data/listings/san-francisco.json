@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "aboingo-services-san-francisco",
+    "name": "Aboingo Services",
+    "city": "San Francisco",
+    "state": "CA",
+    "address": "",
+    "lat": 37.7879363,
+    "lng": -122.4075201,
+    "phone": "(877) 475-6161",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers reliable, fast, and court-compliant service of process throughout California and nationwide.[3]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:50:59",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [],
+      "highlights": [
+        {
+          "text": "5 Recommendations",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Offers reliable, fast, and court-compliant service of process throughout California and nationwide.[3]"
+    }
+  },
+  {
+    "slug": "rhino-process-serving-llc-san-francisco",
+    "name": "Rhino Process Serving LLC",
+    "city": "San Francisco",
+    "state": "CA",
+    "address": "",
+    "lat": 37.7879363,
+    "lng": -122.4075201,
+    "phone": "(833) 711-3400",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides process service and legal support services throughout California, with dedication to client needs.[3]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:50:59",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [],
+      "highlights": [
+        {
+          "text": "2 Recommendations",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Provides process service and legal support services throughout California, with dedication to client needs.[3]"
+    }
+  }
+]

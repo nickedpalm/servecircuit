@@ -1,0 +1,233 @@
+[
+  {
+    "slug": "abc-legal-new-york",
+    "name": "ABC Legal",
+    "city": "New York",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "Not provided",
+    "website": "https://www.abclegal.com/states/new-york",
+    "email": "Steamlined-doc-upload-icon@4x.svg",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process server trusted by the U.S. DOJ. Provides fast, easy, and online service of process throughout New York State.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:06",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "prompt service",
+        "excellent documentation",
+        "professional",
+        "easy to use",
+        "reliable",
+        "thorough"
+      ],
+      "highlights": [
+        {
+          "text": "ABC Legal rocks! This company is the wave of the future.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They make service\u2014which is complicated and time consuming\u2014super easy.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I will definitely use them for all my service needs in the future!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Once I turned it over, they were very quick with great documentation.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ABC Legal has exceptionally strong reputation with 100% positive reviews praising prompt service, professional documentation, simplified process, and reliability."
+    }
+  },
+  {
+    "slug": "all-new-york-process-servers-new-york",
+    "name": "All New York Process Servers",
+    "city": "New York",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "Not provided",
+    "website": "https://allnewyorkps.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in delivering legal documents promptly and in compliance with applicable laws. Staffed by paralegals and experienced professionals.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:06",
+    "sentiment": null
+  },
+  {
+    "slug": "preferred-process-server-inc-new-york",
+    "name": "Preferred Process Server, INC",
+    "city": "New York",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "Not provided",
+    "website": "https://www.ppservers.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Rated #1 New York City process server. Provides process serving services for every legal situation in New York.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:06",
+    "sentiment": null
+  },
+  {
+    "slug": "proof-serve-new-york",
+    "name": "Proof Serve",
+    "city": "New York",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "Not provided",
+    "website": "https://www.proofserve.com/service-areas/new-york",
+    "email": "accounting@proofserve.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nationwide network of vetted process servers with reach extending to all 50 states and U.S. territories, including New York.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:06",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.85,
+      "keywords": [
+        "happy",
+        "satisfied",
+        "platform",
+        "no issues",
+        "concerns-free"
+      ],
+      "highlights": [
+        {
+          "text": "I am so much happier with the platform today",
+          "sentiment": "positive"
+        },
+        {
+          "text": "don't have any real issues or concerns to share",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "All reviews express strong satisfaction with the platform, with reviewers reporting increased happiness and no outstanding concerns."
+    }
+  },
+  {
+    "slug": "rushready-serve-new-york",
+    "name": "RUSHReady Serve",
+    "city": "New York",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "(914) 620-2266",
+    "website": "https://rushreadyserve.com",
+    "email": "rushreadyserve@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process server, notary, and court runner services throughout New York City, Nassau County, Southern Westchester, and Northeast New Jersey.",
+    "certifications": [],
+    "services": [
+      "process service",
+      "court filings",
+      "legal courier",
+      "skip tracing",
+      "notary"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:06",
+    "sentiment": null
+  },
+  {
+    "slug": "us-legal-support-new-york",
+    "name": "U.S. Legal Support",
+    "city": "New York",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "Not provided",
+    "website": "https://www.uslegalsupport.com/process-serving/new-york-city/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Leading provider of process serving, court reporting, and record retrieval services for law firms, corporations, and insurance carriers. Serves all 50 states.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "court reporting",
+      "record retrieval"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:06",
+    "sentiment": null
+  }
+]

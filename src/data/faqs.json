@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How much does a process server cost?",
+    "answer": "Most process servers charge $50\u2013$150 per serve for standard residential service, but expect higher rates for rush orders, difficult locations, rural areas, or multiple attempts. Some charge flat fees; others bill per attempt. Always ask whether the quoted price covers unlimited attempts or just the first\u2014hidden per-attempt fees are common and can inflate invoices significantly."
+  },
+  {
+    "question": "What are typical rush service fees?",
+    "answer": "Same-day or next-day service usually carries a surcharge of 50\u2013100% above standard rates. Some servers charge a flat rush fee ($75\u2013$200 extra); others bill hourly for expedited work. If you have a court deadline within 48 hours, confirm the server can actually hit your window before paying the premium\u2014not all vendors define 'rush' the same way."
+  },
+  {
+    "question": "Do process servers charge for failed attempts?",
+    "answer": "Yes, most do. Standard practice is to charge per attempt, so a defendant who evades service for three visits can cost two to three times the base rate. Clarify upfront whether the quote covers a set number of attempts and what happens if service isn't completed\u2014some vendors offer flat-fee-to-completion packages that cap your exposure."
+  },
+  {
+    "question": "Are process servers required to be licensed?",
+    "answer": "Licensing requirements vary by state\u2014some require a state license or registration, others have no formal requirement at all. In states without licensing, anyone can technically serve papers, which raises quality-control risk. Verify that the server is familiar with your jurisdiction's specific service rules; improper service is one of the most common grounds for defendants to challenge a case."
+  },
+  {
+    "question": "What happens if the defendant contests service in court?",
+    "answer": "The process server may be required to testify about how, when, and where service was made. A professionally prepared affidavit of service is your first line of defense, but if challenged, your server should be willing and available to appear. Before hiring, confirm the vendor has a policy for handling contested service and whether there are additional fees for court appearances."
+  },
+  {
+    "question": "How long does process service typically take?",
+    "answer": "Standard service on a located defendant usually completes within 3\u20137 business days. Difficult-to-locate individuals or rural addresses can stretch to two weeks or more. If you have a filing deadline, work backwards from the court date and build in buffer\u2014most experienced servers will give you a realistic estimate after reviewing the address and case type."
+  },
+  {
+    "question": "What do process servers do when a defendant is avoiding service?",
+    "answer": "Experienced servers use skip-tracing tools (public records, database searches, social media) to locate evasive defendants, vary attempt times, and surveil known locations. Some jurisdictions also allow substitute service, posting, or publication when personal service is exhausted. Ask the vendor what their escalation process is and at what point they recommend pursuing alternate service methods."
+  },
+  {
+    "question": "How do I verify a process server is qualified in the right jurisdiction?",
+    "answer": "For state-licensed jurisdictions, check the state licensing board or court's registered server list. For unlicensed states, ask for proof of professional association membership (NAPPS or a state affiliate) and references from local attorneys. For multi-state matters, confirm the vendor has vetted local agents in each jurisdiction\u2014not just a home-state license applied across state lines."
+  },
+  {
+    "question": "Can a process server also file documents with the court?",
+    "answer": "Many process serving firms offer court filing and e-filing as add-on services, which can simplify vendor management for high-volume collections or litigation practices. Fees and turnaround vary; e-filing is usually faster and cheaper than physical filing. If you use a bundled service, confirm that filing confirmation is provided separately from the proof of service."
+  },
+  {
+    "question": "What's included in a proof of service affidavit?",
+    "answer": "A valid affidavit should include the date, time, and location of service; a physical description of the person served; the method of service; and the server's signature under penalty of perjury. Some jurisdictions require specific language or notarization. Review the form before retaining a server to ensure it meets your court's requirements\u2014a defective affidavit can invalidate otherwise good service."
+  },
+  {
+    "question": "How should a process server communicate status during active cases?",
+    "answer": "At minimum, expect notification after each attempt and prompt delivery of the proof of service upon completion. Higher-volume shops offer online portals with real-time status; smaller independents may communicate by email or phone. For deadline-sensitive matters, establish upfront how often you'll receive updates and what triggers an immediate alert\u2014waiting until the deadline to learn service failed is a common and avoidable problem."
+  },
+  {
+    "question": "When does it make sense to use a national process serving company versus a local independent?",
+    "answer": "National vendors offer centralized billing, consistent workflows, and coverage in all jurisdictions\u2014useful for high-volume collections or multi-state litigation. Local independents often have better knowledge of local courts, judges, and evasion patterns, and may be easier to reach when a case goes sideways. For one-off or locally contested matters, a local specialist often outperforms a national company's regional subcontractor."
+  }
+]

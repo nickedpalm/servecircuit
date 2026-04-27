@@ -1,0 +1,249 @@
+[
+  {
+    "slug": "abc-legal-charlotte",
+    "name": "ABC Legal",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "3333333333",
+    "website": "https://www.abclegal.com/states/nebraska",
+    "email": "internationalinfo@abclegal.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Trusted process serving service starting at $98, providing multiple attempts, proof of service with photo and GPS evidence, used by US DOJ.",
+    "certifications": [],
+    "services": [
+      "Serve documents",
+      "File documents",
+      "Locate defendants",
+      "Proof of service"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:55:07",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.96,
+      "keywords": [
+        "reliable",
+        "user-friendly",
+        "efficient",
+        "responsive communication",
+        "above and beyond",
+        "professional"
+      ],
+      "highlights": [
+        {
+          "text": "They went above and beyond when there were issues locating the defendant",
+          "sentiment": "positive"
+        },
+        {
+          "text": "These guys are the best service company I have ever used",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Fast, easy, efficient and reliable with user-friendly login",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I have found our new process server!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ABC Legal Services has exceptionally strong reviews with consistent praise for reliability, user-friendly platform, responsive support, and willingness to go above and beyond for clients."
+    }
+  },
+  {
+    "slug": "accurate-serve-of-charlotte-charlotte",
+    "name": "Accurate Serve of Charlotte",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "1765344822",
+    "website": "https://www.accurateservecharlotte.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process server company providing legal process services throughout North Carolina, opened in late 2022.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "legal document delivery"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:28",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.97,
+      "keywords": [
+        "rush service",
+        "reliable",
+        "quick turnaround",
+        "professional",
+        "efficient",
+        "highly recommended"
+      ],
+      "highlights": [
+        {
+          "text": "The best server, specially thanks Meghan Buschbacher, she helped me a lot",
+          "sentiment": "positive"
+        },
+        {
+          "text": "served them the next morning! Great service and great value",
+          "sentiment": "positive"
+        },
+        {
+          "text": "If you are looking for a great process server in the Charlotte area, look no further",
+          "sentiment": "positive"
+        },
+        {
+          "text": "she was able to serve the papers immediately the following day without any issues",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Universally positive reviews praising Accurate Serve's rush service capabilities, quick turnaround times, and professional staff led by Meghan Buschbacher, with zero complaints across all reviews."
+    }
+  },
+  {
+    "slug": "all-access-investigation-charlotte",
+    "name": "All Access Investigation",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "(704) 562-4623",
+    "website": "https://www.allaccessinvestigation.com/process-servers",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nationwide process servers by former law enforcement investigators, covering Charlotte, Huntersville, Lake Norman, and Triad areas.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "skip tracing",
+      "document retrieval",
+      "notary",
+      "investigation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:28",
+    "sentiment": null
+  },
+  {
+    "slug": "north-carolina-process-servers-charlotte",
+    "name": "North Carolina Process Servers",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "1777216093",
+    "website": "https://constablecourtservices.com/north-carolina-process-servers/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Dedicated process servers offering reliable, cost-efficient service of legal documents across North Carolina.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "legal document delivery"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:28",
+    "sentiment": null
+  },
+  {
+    "slug": "one-source-process-charlotte",
+    "name": "One Source Process",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "241-2359830",
+    "website": "https://www.onesourceprocess.com/nebraska-process-servers/",
+    "email": "info@onesourceprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional process servers providing fast, reliable, compliant service statewide including skip tracing and court filings.",
+    "certifications": [],
+    "services": [
+      "Process service",
+      "Skip tracing",
+      "Court filings"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:55:07",
+    "sentiment": null
+  },
+  {
+    "slug": "process-servers-of-the-carolinas-llc-charlotte",
+    "name": "Process Servers of the Carolinas LLC",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "P.O. Box 33034, Charlotte, NC",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "(980) 287-1100",
+    "website": "https://www.serve-now.com/moreinfo/process-servers-of-the-carolinas/74",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional process serving and private investigation services statewide in North Carolina and South Carolina, available 24/7.",
+    "certifications": [],
+    "services": [
+      "service of process",
+      "private investigation",
+      "statewide coverage"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:28",
+    "sentiment": null
+  }
+]

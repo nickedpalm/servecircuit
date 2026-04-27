@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "asap-serve-mesa",
+    "name": "ASAP Serve",
+    "city": "Mesa",
+    "state": "AZ",
+    "address": "Not fully provided",
+    "lat": 33.4151005,
+    "lng": -111.831455,
+    "phone": "Not provided",
+    "website": "https://www.asapserve.com",
+    "email": "info@asapserve.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process server covering Mesa, Chandler, Gilbert, Tempe, Scottsdale, Phoenix, Tucson, Flagstaff and nationwide with extended network",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "skip tracing",
+      "legal document delivery"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:22",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.97,
+      "keywords": [
+        "professional",
+        "responsive",
+        "fast",
+        "reliable",
+        "thorough",
+        "friendly"
+      ],
+      "highlights": [
+        {
+          "text": "You won't go wrong. I have used John Osborne and ASAP for years and refer him to all my attorneys and clients.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "John answered his phone on the first ring, and every call thereafter...extremely professional, thorough and kept me informed.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The service we received from John is as good as it gets. All 3 were done that very day and within 2 hours of each other.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "THE REAL DEAL!! Everything went smoothly and the people we were serving got papers the next day. Excellent service and a great price.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ASAP Serve has earned universal acclaim for exceptional responsiveness, speed, professionalism, and reliability in process serving, with clients consistently praising John Osborne as superior to competitors."
+    }
+  },
+  {
+    "slug": "all-about-serving-mesa",
+    "name": "All About Serving",
+    "city": "Mesa",
+    "state": "AZ",
+    "address": "Not fully provided",
+    "lat": 33.4151005,
+    "lng": -111.831455,
+    "phone": "Not provided",
+    "website": "https://www.allaboutserving.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Local Mesa process service company with locations in Chandler, Tempe, Gilbert, Scottsdale and nationwide affiliates serving entire state of Arizona",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "registered agent services",
+      "legal document delivery"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:22",
+    "sentiment": null
+  }
+]

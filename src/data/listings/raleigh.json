@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "proof-serve-raleigh",
+    "name": "Proof Serve",
+    "city": "Raleigh",
+    "state": "NC",
+    "address": "",
+    "lat": 35.7803977,
+    "lng": -78.6390989,
+    "phone": "9557953847",
+    "website": "https://www.proofserve.com/service-areas/north-carolina/raleigh",
+    "email": "accounting@proofserve.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Nationwide network of vetted process servers with coverage in Raleigh and all of North Carolina.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "nationwide network"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:28",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.9,
+      "keywords": [
+        "happy",
+        "platform",
+        "satisfied",
+        "reliable",
+        "issue-free"
+      ],
+      "highlights": [
+        {
+          "text": "I am so much happier with the platform today",
+          "sentiment": "positive"
+        },
+        {
+          "text": "don't have any real issues or concerns to share",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Users express strong satisfaction with the platform and report no significant issues or concerns."
+    }
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "arizona-quick-serve-phoenix",
+    "name": "Arizona Quick Serve",
+    "city": "Phoenix",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 33.4484367,
+    "lng": -112.074141,
+    "phone": "Not provided",
+    "website": "https://www.azprocess.com",
+    "email": "info@azprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Licensed, bonded, insured process server serving legal documents in Arizona and nationwide since 1999",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "legal document delivery"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:22",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.97,
+      "keywords": [
+        "fast service",
+        "excellent customer service",
+        "reliable",
+        "responsive",
+        "fair pricing"
+      ],
+      "highlights": [
+        {
+          "text": "It's not common that a company exceeds your expectations. I was impressed from start to finish.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Fast and accurate. The two most important items you need when you have to have something served",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They answered emails and the phone promptly to help serve the papers at a very fair price.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Arizona Quick Serve was fast, easy and they delivered in the exact timeframe that we needed.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Arizona Quick Serve has an excellent reputation with consistently positive feedback praising their fast turnaround, professional customer service, and reliable delivery."
+    }
+  },
+  {
+    "slug": "superior-process-services-inc-phoenix",
+    "name": "Superior Process Services, Inc",
+    "city": "Phoenix",
+    "state": "AZ",
+    "address": "Not fully provided",
+    "lat": 33.4484367,
+    "lng": -112.074141,
+    "phone": "(480) 420-0877",
+    "website": "https://www.superiorprocessservices.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Arizona Process Server company providing professional legal document services in Maricopa and Pinal counties with 25+ years of experience",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "legal document delivery"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:22",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "process serving",
+        "legal document delivery"
+      ],
+      "highlights": [
+        {
+          "text": "5-star ratings mentioned on website",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Arizona Process Server company providing professional legal document services in Maricopa and Pinal counties with 25+ years of experience"
+    }
+  },
+  {
+    "slug": "us-legal-support-phoenix",
+    "name": "U.S. Legal Support",
+    "city": "Phoenix",
+    "state": "AZ",
+    "address": "Not fully provided",
+    "lat": 33.4484367,
+    "lng": -112.074141,
+    "phone": "Not provided",
+    "website": "https://www.uslegalsupport.com/process-serving/phoenix/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Leading provider of process serving, court reporting and record retrieval services for law firms, corporations, and insurance carriers",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "court reporting",
+      "record retrieval"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:53:22",
+    "sentiment": null
+  }
+]

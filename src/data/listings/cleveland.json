@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "all-ohio-247-process-servers-cleveland",
+    "name": "All Ohio 24/7 Process Servers",
+    "city": "Cleveland",
+    "state": "OH",
+    "address": "3197 E 137th St, Cleveland, OH 44120",
+    "lat": 41.4718447,
+    "lng": -81.587444,
+    "phone": "(216) 906-9444",
+    "website": "https://processserviceohio.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 0,
+    "description": "Professional process servers serving all 88 Ohio counties, nationwide and international, with court filings, investigations, skip tracing, and legal research.",
+    "certifications": [],
+    "services": [
+      "process serving",
+      "court filings",
+      "skip tracing",
+      "investigations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:54",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "process serving",
+        "court filings",
+        "skip tracing",
+        "investigations"
+      ],
+      "highlights": [
+        {
+          "text": "Five-Star Rated",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We know the law, and we keep it on your side",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Professional process servers serving all 88 Ohio counties, nationwide and international, with court filings, investigations, skip tracing, and legal research."
+    }
+  },
+  {
+    "slug": "tam-co-processing-llc-cleveland",
+    "name": "Tam & Co. Processing LLC",
+    "city": "Cleveland",
+    "state": "OH",
+    "address": "12416 Cooley Ave., Cleveland, Ohio 44111",
+    "lat": 41.4542185,
+    "lng": -81.7745045,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process serving in Cleveland.",
+    "certifications": [],
+    "services": [
+      "process serving"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:54",
+    "sentiment": null
+  }
+]

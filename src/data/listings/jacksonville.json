@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "abc-legal-jacksonville",
+    "name": "ABC Legal",
+    "city": "Jacksonville",
+    "state": "FL",
+    "address": "Not provided",
+    "lat": 30.3262247,
+    "lng": -81.6579179,
+    "phone": "Not provided",
+    "website": "https://www.abclegal.com/states/illinois",
+    "email": "Steamlined-doc-upload-icon@4x.svg",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Process server service across Illinois with no hidden fees",
+    "certifications": [],
+    "services": [
+      "service of process"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:36",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.96,
+      "keywords": [
+        "efficient",
+        "professional",
+        "prompt",
+        "cost-effective",
+        "communication",
+        "reliable",
+        "top-notch"
+      ],
+      "highlights": [
+        {
+          "text": "We could not be more pleased with ABC Legal! They're efficient and cost-effective",
+          "sentiment": "positive"
+        },
+        {
+          "text": "top notch, prompt, and effective, with realtime updates every step of the way",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Service was facilitated with professionalism and communication through each attempt",
+          "sentiment": "positive"
+        },
+        {
+          "text": "very easy to communicate with staff about orders",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ABC Legal receives overwhelmingly positive feedback for professional, efficient service with excellent communication, competitive pricing, and reliable real-time updates."
+    }
+  },
+  {
+    "slug": "accurate-serve-of-orlando-jacksonville",
+    "name": "Accurate Serve of Orlando",
+    "city": "Jacksonville",
+    "state": "FL",
+    "address": "Not provided",
+    "lat": 30.3262247,
+    "lng": -81.6579179,
+    "phone": "Not provided",
+    "website": "https://www.accurateserveorlando.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Founded in 2009, offers superior service at low cost. Primary coverage includes Orange, Osceola, and Seminole Counties with 37 offices across Florida covering over 53 counties.",
+    "certifications": [],
+    "services": [
+      "Process serving",
+      "Multi-county coverage",
+      "Statewide service"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:25",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.96,
+      "keywords": [
+        "fast",
+        "communication",
+        "organized",
+        "reliable",
+        "professional",
+        "seamless"
+      ],
+      "highlights": [
+        {
+          "text": "They were amazing, fast, had excellent communication. Thank you!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Well organized office, great communication and seamless quick payment.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Succeeded where other process servers and sheriff couldn't after 3.5 months.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They are kind of the standard around here. They know how important the work is.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Consistently praised for fast turnaround, exceptional communication, and reliability in handling difficult cases that competitors refused."
+    }
+  },
+  {
+    "slug": "constable-court-services-jacksonville",
+    "name": "Constable Court Services",
+    "city": "Jacksonville",
+    "state": "FL",
+    "address": "Not provided",
+    "lat": 30.3262247,
+    "lng": -81.6579179,
+    "phone": "Not provided",
+    "website": "https://constablecourtservices.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "National process serving company with 40 years of experience. Certified professional process servers with 96% success rate for executing service of process in Florida.",
+    "certifications": [],
+    "services": [
+      "Process serving",
+      "Legal document delivery",
+      "Nationwide service"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:25",
+    "sentiment": null
+  },
+  {
+    "slug": "one-source-process-jacksonville",
+    "name": "One Source Process",
+    "city": "Jacksonville",
+    "state": "FL",
+    "address": "Not provided",
+    "lat": 30.3262247,
+    "lng": -81.6579179,
+    "phone": "Not provided",
+    "website": "https://www.onesourceprocess.com/illinois-process-servers/",
+    "email": "info@onesourceprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional process service, skip tracing, court filings, and legal services across Illinois",
+    "certifications": [],
+    "services": [
+      "process service",
+      "skip tracing",
+      "court filings",
+      "legal services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:51:36",
+    "sentiment": null
+  }
+]

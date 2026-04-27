@@ -1,0 +1,113 @@
+[
+  {
+    "slug": "professional-process-servers-inc-milwaukee",
+    "name": "Professional Process Servers, Inc.",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "7532486963",
+    "website": "https://www.ppsmilwaukee.com",
+    "email": "2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Milwaukee process serving company covering all of Wisconsin, starting at $60 per serve in Milwaukee. Offers quotes for nationwide service.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:54:07",
+    "sentiment": null
+  },
+  {
+    "slug": "spartan-civil-process-milwaukee",
+    "name": "Spartan Civil Process",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "1608225569",
+    "website": "https://spartancivilprocess.com",
+    "email": "spartancivilprocess@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Civil process server in Madison and surrounding areas for evictions, divorce papers, summonses, subpoenas, and court documents. Reliable and discreet.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:54:07",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "responsive",
+        "timely",
+        "professional",
+        "efficient",
+        "thorough",
+        "fast"
+      ],
+      "highlights": [
+        {
+          "text": "Paul is consistently very responsive and gets the job done quickly and efficiently",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He is very responsive, timely and thorough with all our needs",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Spartan Civil is professional, always timely, and highly recommended",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Fast service and always kept me updated! Will definitely hire them again! 10/10",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Spartan Civil Process consistently receives overwhelmingly positive reviews praising their responsiveness, professionalism, timeliness, and excellent communication."
+    }
+  },
+  {
+    "slug": "us-legal-support-milwaukee",
+    "name": "U.S. Legal Support",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "",
+    "website": "https://www.uslegalsupport.com/process-serving/milwaukee/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Milwaukee-based process servers for law firms, corporations, and insurance. Provides registered servers statewide with professionalism and expertise.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:54:07",
+    "sentiment": null
+  }
+]

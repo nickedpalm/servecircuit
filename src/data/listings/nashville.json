@@ -1,0 +1,225 @@
+[
+  {
+    "slug": "abc-legal-nashville",
+    "name": "ABC Legal",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "3333333333",
+    "website": "https://www.abclegal.com/states/tennessee",
+    "email": "internationalinfo@abclegal.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Service of process anywhere in Tennessee starting at $88, with 4-6 attempts. Also offers filing documents, locating defendants, and return of service.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:44",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "reliable",
+        "professional",
+        "efficient",
+        "user-friendly",
+        "excellent support",
+        "thorough"
+      ],
+      "highlights": [
+        {
+          "text": "Service through ABC Legal Services was perfect. They went above and beyond.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "These guys are the best service company I have ever used. I highly recommend them.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Fast, easy, efficient and reliable with user-friendly login, updates throughout.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ABC Legal receives uniformly excellent reviews praising their reliability, professionalism, user-friendly platform, and outstanding customer support across multiple states."
+    }
+  },
+  {
+    "slug": "cga-solutions-nashville",
+    "name": "CGA Solutions",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "1866217858",
+    "website": "https://cga-solutions.com/process-server-tennessee/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Statewide Tennessee process service with over 20 years experience. Handles court and legal documents professionally in compliance with regulations.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:44",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.96,
+      "keywords": [
+        "reliable",
+        "professional",
+        "thorough",
+        "trustworthy",
+        "responsive",
+        "dedicated",
+        "superb",
+        "above-and-beyond"
+      ],
+      "highlights": [
+        {
+          "text": "He provided top shelf service and did more for my client than he really had to do.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Chilton Investigation is fast and reliable. Great Service!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "never let me down, despite me springing last minute issues on them! Highly recommended!!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I would probably still be in prison today if it were not for Alex Chilton and his superb investigative skills.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Overwhelmingly positive reputation with consistent praise from legal professionals for exceptional reliability, professionalism, thoroughness, and transformative investigative work that directly impacts client outcomes."
+    }
+  },
+  {
+    "slug": "holton-services-nashville",
+    "name": "Holton Services",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "(615)499-6522",
+    "website": "http://www.holtonservices.org",
+    "email": "-Brad@HoltonServices.org",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Personal process service in Nashville Davidson County and Middle TN areas including Murfreesboro, Franklin, Clarksville. Full-time local process server with over 4,000 serves.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:44",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.88,
+      "keywords": [
+        "experienced",
+        "professional",
+        "reliable",
+        "trustworthy",
+        "efficient",
+        "legal expertise"
+      ],
+      "highlights": [
+        {
+          "text": "discreetly serving the Nashville and Middle Tennessee area for years",
+          "sentiment": "positive"
+        },
+        {
+          "text": "understands the Middle Tennessee legal system",
+          "sentiment": "positive"
+        },
+        {
+          "text": "serve all of your legal documents timely, efficiently, and intelligently",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Trust our smarts and experience",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Holton Services presents itself as an experienced, professional process serving company with deep local legal expertise and commitment to document chain-of-custody standards."
+    }
+  },
+  {
+    "slug": "one-source-process-nashville",
+    "name": "One Source Process",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "241-2359830",
+    "website": "https://www.onesourceprocess.com/tennessee-process-servers/",
+    "email": "info@onesourceprocess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Reliable process service in Nashville, Memphis, Clarksville, Chattanooga and statewide. Specializes in process service, skip tracing, court filings, and other legal services.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:44",
+    "sentiment": null
+  },
+  {
+    "slug": "smoky-mountain-process-legal-services-nashville",
+    "name": "Smoky Mountain Process & Legal Services",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "2545352419",
+    "website": "https://www.besttnserver.com",
+    "email": "2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional investigative process servers in Knoxville and Nashville. Bonded, insured, approved by Knox County General Sessions Court.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 14:52:44",
+    "sentiment": null
+  }
+]
